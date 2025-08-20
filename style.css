@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+  background: linear-gradient(to bottom, #fbc2eb 0%, #a6c1ee 100%);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+.container {
+  max-width: 600px;
+}
+h1 {
+  font-size: 2em;
+}
+p {
+  font-size: 1.2em;
+  margin-top: 20px;
+}
